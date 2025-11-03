@@ -1,0 +1,1 @@
+bu kopya data preper fonksiyonunu değiştirmeden önce oluşturuyorum. data preperda y değerleri için farklı stratejiler deneyeceğim.

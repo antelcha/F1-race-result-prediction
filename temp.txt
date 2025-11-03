@@ -1,0 +1,439 @@
+2024_Saudi_Arabian_Grand_Prix_Race.pkl başarıyla yüklendi. [1/146] 
+2024 Season Round 2: Saudi Arabian Grand Prix - Race
+
+2020_Hungarian_Grand_Prix_Race.pkl başarıyla yüklendi. [2/146] 
+2020 Season Round 3: Hungarian Grand Prix - Race
+
+2024_Emilia_Romagna_Grand_Prix_Race.pkl başarıyla yüklendi. [3/146] 
+2024 Season Round 7: Emilia Romagna Grand Prix - Race
+
+2021_Azerbaijan_Grand_Prix_Race.pkl başarıyla yüklendi. [4/146] 
+2021 Season Round 6: Azerbaijan Grand Prix - Race
+
+2022_Monaco_Grand_Prix_Race.pkl başarıyla yüklendi. [5/146] 
+2022 Season Round 7: Monaco Grand Prix - Race
+
+2022_Mexico_City_Grand_Prix_Race.pkl başarıyla yüklendi. [6/146] 
+2022 Season Round 20: Mexico City Grand Prix - Race
+
+2021_Dutch_Grand_Prix_Race.pkl başarıyla yüklendi. [7/146] 
+2021 Season Round 13: Dutch Grand Prix - Race
+
+2018_Russian_Grand_Prix_Race.pkl başarıyla yüklendi. [8/146] 
+2018 Season Round 16: Russian Grand Prix - Race
+
+2024_Qatar_Grand_Prix_Race.pkl başarıyla yüklendi. [9/146] 
+2024 Season Round 23: Qatar Grand Prix - Race
+
+2023_Japanese_Grand_Prix_Race.pkl başarıyla yüklendi. [10/146] 
+2023 Season Round 16: Japanese Grand Prix - Race
+
+2018_Austrian_Grand_Prix_Race.pkl başarıyla yüklendi. [11/146] 
+2018 Season Round 9: Austrian Grand Prix - Race
+
+2024_Austrian_Grand_Prix_Race.pkl başarıyla yüklendi. [12/146] 
+2024 Season Round 11: Austrian Grand Prix - Race
+
+2018_Mexican_Grand_Prix_Race.pkl başarıyla yüklendi. [13/146] 
+2018 Season Round 19: Mexican Grand Prix - Race
+
+2021_Abu_Dhabi_Grand_Prix_Race.pkl başarıyla yüklendi. [14/146] 
+2021 Season Round 22: Abu Dhabi Grand Prix - Race
+
+2020_Sakhir_Grand_Prix_Race.pkl başarıyla yüklendi. [15/146] 
+2020 Season Round 16: Sakhir Grand Prix - Race
+
+2021_British_Grand_Prix_Race.pkl başarıyla yüklendi. [16/146] 
+2021 Season Round 10: British Grand Prix - Race
+
+2021_Italian_Grand_Prix_Race.pkl başarıyla yüklendi. [17/146] 
+2021 Season Round 14: Italian Grand Prix - Race
+
+2019_Chinese_Grand_Prix_Race.pkl başarıyla yüklendi. [18/146] 
+2019 Season Round 3: Chinese Grand Prix - Race
+
+2023_Qatar_Grand_Prix_Race.pkl başarıyla yüklendi. [19/146] 
+2023 Season Round 17: Qatar Grand Prix - Race
+
+2021_Bahrain_Grand_Prix_Race.pkl başarıyla yüklendi. [20/146] 
+2021 Season Round 1: Bahrain Grand Prix - Race
+
+2021_São_Paulo_Grand_Prix_Race.pkl başarıyla yüklendi. [21/146] 
+2021 Season Round 19: São Paulo Grand Prix - Race
+
+2019_Brazilian_Grand_Prix_Race.pkl başarıyla yüklendi. [22/146] 
+2019 Season Round 20: Brazilian Grand Prix - Race
+
+2024_Italian_Grand_Prix_Race.pkl başarıyla yüklendi. [23/146] 
+2024 Season Round 16: Italian Grand Prix - Race
+
+2024_British_Grand_Prix_Race.pkl başarıyla yüklendi. [24/146] 
+2024 Season Round 12: British Grand Prix - Race
+
+2020_Belgian_Grand_Prix_Race.pkl başarıyla yüklendi. [25/146] 
+2020 Season Round 7: Belgian Grand Prix - Race
+
+2022_Emilia_Romagna_Grand_Prix_Race.pkl başarıyla yüklendi. [26/146] 
+2022 Season Round 4: Emilia Romagna Grand Prix - Race
+
+2022_Canadian_Grand_Prix_Race.pkl başarıyla yüklendi. [27/146] 
+2022 Season Round 9: Canadian Grand Prix - Race
+
+2024_Bahrain_Grand_Prix_Race.pkl başarıyla yüklendi. [28/146] 
+2024 Season Round 1: Bahrain Grand Prix - Race
+
+2020_Spanish_Grand_Prix_Race.pkl başarıyla yüklendi. [29/146] 
+2020 Season Round 6: Spanish Grand Prix - Race
+
+2019_Russian_Grand_Prix_Race.pkl başarıyla yüklendi. [30/146] 
+2019 Season Round 16: Russian Grand Prix - Race
+
+2024_United_States_Grand_Prix_Race.pkl başarıyla yüklendi. [31/146] 
+2024 Season Round 19: United States Grand Prix - Race
+
+2023_Miami_Grand_Prix_Race.pkl başarıyla yüklendi. [32/146] 
+2023 Season Round 5: Miami Grand Prix - Race
+
+2019_Japanese_Grand_Prix_Race.pkl başarıyla yüklendi. [33/146] 
+2019 Season Round 17: Japanese Grand Prix - Race
+
+2022_Austrian_Grand_Prix_Race.pkl başarıyla yüklendi. [34/146] 
+2022 Season Round 11: Austrian Grand Prix - Race
+
+2024_Monaco_Grand_Prix_Race.pkl başarıyla yüklendi. [35/146] 
+2024 Season Round 8: Monaco Grand Prix - Race
+
+2020_70th_Anniversary_Grand_Prix_Race.pkl başarıyla yüklendi. [36/146] 
+2020 Season Round 5: 70th Anniversary Grand Prix - Race
+
+2024_Canadian_Grand_Prix_Race.pkl başarıyla yüklendi. [37/146] 
+2024 Season Round 9: Canadian Grand Prix - Race
+
+2021_Hungarian_Grand_Prix_Race.pkl başarıyla yüklendi. [38/146] 
+2021 Season Round 11: Hungarian Grand Prix - Race
+
+2021_Belgian_Grand_Prix_Race.pkl başarıyla yüklendi. [39/146] 
+2021 Season Round 12: Belgian Grand Prix - Race
+
+2021_Qatar_Grand_Prix_Race.pkl başarıyla yüklendi. [40/146] 
+2021 Season Round 20: Qatar Grand Prix - Race
+
+2018_Canadian_Grand_Prix_Race.pkl başarıyla yüklendi. [41/146] 
+2018 Season Round 7: Canadian Grand Prix - Race
+
+2021_Mexico_City_Grand_Prix_Race.pkl başarıyla yüklendi. [42/146] 
+2021 Season Round 18: Mexico City Grand Prix - Race
+
+2021_Spanish_Grand_Prix_Race.pkl başarıyla yüklendi. [43/146] 
+2021 Season Round 4: Spanish Grand Prix - Race
+
+2023_Monaco_Grand_Prix_Race.pkl başarıyla yüklendi. [44/146] 
+2023 Season Round 6: Monaco Grand Prix - Race
+
+2024_Belgian_Grand_Prix_Race.pkl başarıyla yüklendi. [45/146] 
+2024 Season Round 14: Belgian Grand Prix - Race
+
+2019_Mexican_Grand_Prix_Race.pkl başarıyla yüklendi. [46/146] 
+2019 Season Round 18: Mexican Grand Prix - Race
+
+2018_Brazilian_Grand_Prix_Race.pkl başarıyla yüklendi. [47/146] 
+2018 Season Round 20: Brazilian Grand Prix - Race
+
+2020_British_Grand_Prix_Race.pkl başarıyla yüklendi. [48/146] 
+2020 Season Round 4: British Grand Prix - Race
+
+2024_Dutch_Grand_Prix_Race.pkl başarıyla yüklendi. [49/146] 
+2024 Season Round 15: Dutch Grand Prix - Race
+
+2024_Miami_Grand_Prix_Race.pkl başarıyla yüklendi. [50/146] 
+2024 Season Round 6: Miami Grand Prix - Race
+
+2022_French_Grand_Prix_Race.pkl başarıyla yüklendi. [51/146] 
+2022 Season Round 12: French Grand Prix - Race
+
+2020_Italian_Grand_Prix_Race.pkl başarıyla yüklendi. [52/146] 
+2020 Season Round 8: Italian Grand Prix - Race
+
+2020_Abu_Dhabi_Grand_Prix_Race.pkl başarıyla yüklendi. [53/146] 
+2020 Season Round 17: Abu Dhabi Grand Prix - Race
+
+2018_Chinese_Grand_Prix_Race.pkl başarıyla yüklendi. [54/146] 
+2018 Season Round 3: Chinese Grand Prix - Race
+
+2024_Spanish_Grand_Prix_Race.pkl başarıyla yüklendi. [55/146] 
+2024 Season Round 10: Spanish Grand Prix - Race
+
+2020_Bahrain_Grand_Prix_Race.pkl başarıyla yüklendi. [56/146] 
+2020 Season Round 15: Bahrain Grand Prix - Race
+
+2021_Austrian_Grand_Prix_Race.pkl başarıyla yüklendi. [57/146] 
+2021 Season Round 9: Austrian Grand Prix - Race
+
+2024_Mexico_City_Grand_Prix_Race.pkl başarıyla yüklendi. [58/146] 
+2024 Season Round 20: Mexico City Grand Prix - Race
+
+2019_German_Grand_Prix_Race.pkl başarıyla yüklendi. [59/146] 
+2019 Season Round 11: German Grand Prix - Race
+
+2023_Italian_Grand_Prix_Race.pkl başarıyla yüklendi. [60/146] 
+2023 Season Round 14: Italian Grand Prix - Race
+
+2018_Spanish_Grand_Prix_Race.pkl başarıyla yüklendi. [61/146] 
+2018 Season Round 5: Spanish Grand Prix - Race
+
+2023_British_Grand_Prix_Race.pkl başarıyla yüklendi. [62/146] 
+2023 Season Round 10: British Grand Prix - Race
+
+2024_Chinese_Grand_Prix_Race.pkl başarıyla yüklendi. [63/146] 
+2024 Season Round 5: Chinese Grand Prix - Race
+
+2019_Canadian_Grand_Prix_Race.pkl başarıyla yüklendi. [64/146] 
+2019 Season Round 7: Canadian Grand Prix - Race
+
+2023_Bahrain_Grand_Prix_Race.pkl başarıyla yüklendi. [65/146] 
+2023 Season Round 1: Bahrain Grand Prix - Race
+
+2021_Styrian_Grand_Prix_Race.pkl başarıyla yüklendi. [66/146] 
+2021 Season Round 8: Styrian Grand Prix - Race
+
+2021_Saudi_Arabian_Grand_Prix_Race.pkl başarıyla yüklendi. [67/146] 
+2021 Season Round 21: Saudi Arabian Grand Prix - Race
+
+2018_Belgian_Grand_Prix_Race.pkl başarıyla yüklendi. [68/146] 
+2018 Season Round 13: Belgian Grand Prix - Race
+
+2019_Bahrain_Grand_Prix_Race.pkl başarıyla yüklendi. [69/146] 
+2019 Season Round 2: Bahrain Grand Prix - Race
+
+2022_Australian_Grand_Prix_Race.pkl başarıyla yüklendi. [70/146] 
+2022 Season Round 3: Australian Grand Prix - Race
+
+2022_Belgian_Grand_Prix_Race.pkl başarıyla yüklendi. [71/146] 
+2022 Season Round 14: Belgian Grand Prix - Race
+
+2018_Abu_Dhabi_Grand_Prix_Race.pkl başarıyla yüklendi. [72/146] 
+2018 Season Round 21: Abu Dhabi Grand Prix - Race
+
+2020_Austrian_Grand_Prix_Race.pkl başarıyla yüklendi. [73/146] 
+2020 Season Round 1: Austrian Grand Prix - Race
+
+2024_Japanese_Grand_Prix_Race.pkl başarıyla yüklendi. [74/146] 
+2024 Season Round 4: Japanese Grand Prix - Race
+
+2023_Abu_Dhabi_Grand_Prix_Race.pkl başarıyla yüklendi. [75/146] 
+2023 Season Round 22: Abu Dhabi Grand Prix - Race
+
+2019_British_Grand_Prix_Race.pkl başarıyla yüklendi. [76/146] 
+2019 Season Round 10: British Grand Prix - Race
+
+2019_Italian_Grand_Prix_Race.pkl başarıyla yüklendi. [77/146] 
+2019 Season Round 14: Italian Grand Prix - Race
+
+2019_United_States_Grand_Prix_Race.pkl başarıyla yüklendi. [78/146] 
+2019 Season Round 19: United States Grand Prix - Race
+
+2022_Spanish_Grand_Prix_Race.pkl başarıyla yüklendi. [79/146] 
+2022 Season Round 6: Spanish Grand Prix - Race
+
+2024_Australian_Grand_Prix_Race.pkl başarıyla yüklendi. [80/146] 
+2024 Season Round 3: Australian Grand Prix - Race
+
+2023_Azerbaijan_Grand_Prix_Race.pkl başarıyla yüklendi. [81/146] 
+2023 Season Round 4: Azerbaijan Grand Prix - Race
+
+2023_Austrian_Grand_Prix_Race.pkl başarıyla yüklendi. [82/146] 
+2023 Season Round 9: Austrian Grand Prix - Race
+
+2018_Monaco_Grand_Prix_Race.pkl başarıyla yüklendi. [83/146] 
+2018 Season Round 6: Monaco Grand Prix - Race
+
+2019_Australian_Grand_Prix_Race.pkl başarıyla yüklendi. [84/146] 
+2019 Season Round 1: Australian Grand Prix - Race
+
+2018_Japanese_Grand_Prix_Race.pkl başarıyla yüklendi. [85/146] 
+2018 Season Round 17: Japanese Grand Prix - Race
+
+2021_Monaco_Grand_Prix_Race.pkl başarıyla yüklendi. [86/146] 
+2021 Season Round 5: Monaco Grand Prix - Race
+
+2018_Azerbaijan_Grand_Prix_Race.pkl başarıyla yüklendi. [87/146] 
+2018 Season Round 4: Azerbaijan Grand Prix - Race
+
+2020_Russian_Grand_Prix_Race.pkl başarıyla yüklendi. [88/146] 
+2020 Season Round 10: Russian Grand Prix - Race
+
+2020_Tuscan_Grand_Prix_Race.pkl başarıyla yüklendi. [89/146] 
+2020 Season Round 9: Tuscan Grand Prix - Race
+
+2021_Portuguese_Grand_Prix_Race.pkl başarıyla yüklendi. [90/146] 
+2021 Season Round 3: Portuguese Grand Prix - Race
+
+2022_Dutch_Grand_Prix_Race.pkl başarıyla yüklendi. [91/146] 
+2022 Season Round 15: Dutch Grand Prix - Race
+
+2022_Miami_Grand_Prix_Race.pkl başarıyla yüklendi. [92/146] 
+2022 Season Round 5: Miami Grand Prix - Race
+
+2023_Saudi_Arabian_Grand_Prix_Race.pkl başarıyla yüklendi. [93/146] 
+2023 Season Round 2: Saudi Arabian Grand Prix - Race
+
+2021_Turkish_Grand_Prix_Race.pkl başarıyla yüklendi. [94/146] 
+2021 Season Round 16: Turkish Grand Prix - Race
+
+2019_Hungarian_Grand_Prix_Race.pkl başarıyla yüklendi. [95/146] 
+2019 Season Round 12: Hungarian Grand Prix - Race
+
+2022_United_States_Grand_Prix_Race.pkl başarıyla yüklendi. [96/146] 
+2022 Season Round 19: United States Grand Prix - Race
+
+2022_Singapore_Grand_Prix_Race.pkl başarıyla yüklendi. [97/146] 
+2022 Season Round 17: Singapore Grand Prix - Race
+
+2023_São_Paulo_Grand_Prix_Race.pkl başarıyla yüklendi. [98/146] 
+2023 Season Round 20: São Paulo Grand Prix - Race
+
+2019_French_Grand_Prix_Race.pkl başarıyla yüklendi. [99/146] 
+2019 Season Round 8: French Grand Prix - Race
+
+2020_Emilia_Romagna_Grand_Prix_Race.pkl başarıyla yüklendi. [100/146] 
+2020 Season Round 13: Emilia Romagna Grand Prix - Race
+
+2022_Hungarian_Grand_Prix_Race.pkl başarıyla yüklendi. [101/146] 
+2022 Season Round 13: Hungarian Grand Prix - Race
+
+2019_Singapore_Grand_Prix_Race.pkl başarıyla yüklendi. [102/146] 
+2019 Season Round 15: Singapore Grand Prix - Race
+
+2022_Abu_Dhabi_Grand_Prix_Race.pkl başarıyla yüklendi. [103/146] 
+2022 Season Round 22: Abu Dhabi Grand Prix - Race
+
+2018_Bahrain_Grand_Prix_Race.pkl başarıyla yüklendi. [104/146] 
+2018 Season Round 2: Bahrain Grand Prix - Race
+
+2023_Belgian_Grand_Prix_Race.pkl başarıyla yüklendi. [105/146] 
+2023 Season Round 12: Belgian Grand Prix - Race
+
+2019_Monaco_Grand_Prix_Race.pkl başarıyla yüklendi. [106/146] 
+2019 Season Round 6: Monaco Grand Prix - Race
+
+2024_Hungarian_Grand_Prix_Race.pkl başarıyla yüklendi. [107/146] 
+2024 Season Round 13: Hungarian Grand Prix - Race
+
+2019_Abu_Dhabi_Grand_Prix_Race.pkl başarıyla yüklendi. [108/146] 
+2019 Season Round 21: Abu Dhabi Grand Prix - Race
+
+2018_British_Grand_Prix_Race.pkl başarıyla yüklendi. [109/146] 
+2018 Season Round 10: British Grand Prix - Race
+
+2021_United_States_Grand_Prix_Race.pkl başarıyla yüklendi. [110/146] 
+2021 Season Round 17: United States Grand Prix - Race
+
+2024_Singapore_Grand_Prix_Race.pkl başarıyla yüklendi. [111/146] 
+2024 Season Round 18: Singapore Grand Prix - Race
+
+2023_Spanish_Grand_Prix_Race.pkl başarıyla yüklendi. [112/146] 
+2023 Season Round 7: Spanish Grand Prix - Race
+
+2018_Italian_Grand_Prix_Race.pkl başarıyla yüklendi. [113/146] 
+2018 Season Round 14: Italian Grand Prix - Race
+
+2023_Las_Vegas_Grand_Prix_Race.pkl başarıyla yüklendi. [114/146] 
+2023 Season Round 21: Las Vegas Grand Prix - Race
+
+2019_Spanish_Grand_Prix_Race.pkl başarıyla yüklendi. [115/146] 
+2019 Season Round 5: Spanish Grand Prix - Race
+
+2023_Canadian_Grand_Prix_Race.pkl başarıyla yüklendi. [116/146] 
+2023 Season Round 8: Canadian Grand Prix - Race
+
+2022_Italian_Grand_Prix_Race.pkl başarıyla yüklendi. [117/146] 
+2022 Season Round 16: Italian Grand Prix - Race
+
+2022_Azerbaijan_Grand_Prix_Race.pkl başarıyla yüklendi. [118/146] 
+2022 Season Round 8: Azerbaijan Grand Prix - Race
+
+2020_Eifel_Grand_Prix_Race.pkl başarıyla yüklendi. [119/146] 
+2020 Season Round 11: Eifel Grand Prix - Race
+
+2023_Mexico_City_Grand_Prix_Race.pkl başarıyla yüklendi. [120/146] 
+2023 Season Round 19: Mexico City Grand Prix - Race
+
+2022_British_Grand_Prix_Race.pkl başarıyla yüklendi. [121/146] 
+2022 Season Round 10: British Grand Prix - Race
+
+2018_United_States_Grand_Prix_Race.pkl başarıyla yüklendi. [122/146] 
+2018 Season Round 18: United States Grand Prix - Race
+
+2022_Bahrain_Grand_Prix_Race.pkl başarıyla yüklendi. [123/146] 
+2022 Season Round 1: Bahrain Grand Prix - Race
+
+2021_French_Grand_Prix_Race.pkl başarıyla yüklendi. [124/146] 
+2021 Season Round 7: French Grand Prix - Race
+
+2020_Styrian_Grand_Prix_Race.pkl başarıyla yüklendi. [125/146] 
+2020 Season Round 2: Styrian Grand Prix - Race
+
+2019_Belgian_Grand_Prix_Race.pkl başarıyla yüklendi. [126/146] 
+2019 Season Round 13: Belgian Grand Prix - Race
+
+2023_Australian_Grand_Prix_Race.pkl başarıyla yüklendi. [127/146] 
+2023 Season Round 3: Australian Grand Prix - Race
+
+2024_Azerbaijan_Grand_Prix_Race.pkl başarıyla yüklendi. [128/146] 
+2024 Season Round 17: Azerbaijan Grand Prix - Race
+
+2018_French_Grand_Prix_Race.pkl başarıyla yüklendi. [129/146] 
+2018 Season Round 8: French Grand Prix - Race
+
+2019_Azerbaijan_Grand_Prix_Race.pkl başarıyla yüklendi. [130/146] 
+2019 Season Round 4: Azerbaijan Grand Prix - Race
+
+2023_Hungarian_Grand_Prix_Race.pkl başarıyla yüklendi. [131/146] 
+2023 Season Round 11: Hungarian Grand Prix - Race
+
+2020_Turkish_Grand_Prix_Race.pkl başarıyla yüklendi. [132/146] 
+2020 Season Round 14: Turkish Grand Prix - Race
+
+2018_Singapore_Grand_Prix_Race.pkl başarıyla yüklendi. [133/146] 
+2018 Season Round 15: Singapore Grand Prix - Race
+
+2018_German_Grand_Prix_Race.pkl başarıyla yüklendi. [134/146] 
+2018 Season Round 11: German Grand Prix - Race
+
+2018_Hungarian_Grand_Prix_Race.pkl başarıyla yüklendi. [135/146] 
+2018 Season Round 12: Hungarian Grand Prix - Race
+
+2023_Singapore_Grand_Prix_Race.pkl başarıyla yüklendi. [136/146] 
+2023 Season Round 15: Singapore Grand Prix - Race
+
+2022_São_Paulo_Grand_Prix_Race.pkl başarıyla yüklendi. [137/146] 
+2022 Season Round 21: São Paulo Grand Prix - Race
+
+2019_Austrian_Grand_Prix_Race.pkl başarıyla yüklendi. [138/146] 
+2019 Season Round 9: Austrian Grand Prix - Race
+
+2023_United_States_Grand_Prix_Race.pkl başarıyla yüklendi. [139/146] 
+2023 Season Round 18: United States Grand Prix - Race
+
+2022_Saudi_Arabian_Grand_Prix_Race.pkl başarıyla yüklendi. [140/146] 
+2022 Season Round 2: Saudi Arabian Grand Prix - Race
+
+2024_Las_Vegas_Grand_Prix_Race.pkl başarıyla yüklendi. [141/146] 
+2024 Season Round 22: Las Vegas Grand Prix - Race
+
+2022_Japanese_Grand_Prix_Race.pkl başarıyla yüklendi. [142/146] 
+2022 Season Round 18: Japanese Grand Prix - Race
+
+2024_São_Paulo_Grand_Prix_Race.pkl başarıyla yüklendi. [143/146] 
+2024 Season Round 21: São Paulo Grand Prix - Race
+
+2021_Russian_Grand_Prix_Race.pkl başarıyla yüklendi. [144/146] 
+2021 Season Round 15: Russian Grand Prix - Race
+
+2020_Portuguese_Grand_Prix_Race.pkl başarıyla yüklendi. [145/146] 
+2020 Season Round 12: Portuguese Grand Prix - Race
+
+2021_Emilia_Romagna_Grand_Prix_Race.pkl başarıyla yüklendi. [146/146] 
+2021 Season Round 2: Emilia Romagna Grand Prix - Race
+
+Toplam 146 oturum başarıyla yüklendi.
